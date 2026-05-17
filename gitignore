@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Bot data — admins are managed via /addadmin so this file shouldn't live in Git
+admins.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
